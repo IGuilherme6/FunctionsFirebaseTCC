@@ -1,0 +1,19 @@
+[debug] [2025-10-11T15:53:44.294Z] ----------------------------------------------------------------------
+[debug] [2025-10-11T15:53:44.296Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\guilh\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init functions
+[debug] [2025-10-11T15:53:44.297Z] CLI Version:   14.19.1
+[debug] [2025-10-11T15:53:44.297Z] Platform:      win32
+[debug] [2025-10-11T15:53:44.297Z] Node Version:  v22.18.0
+[debug] [2025-10-11T15:53:44.297Z] Time:          Sat Oct 11 2025 11:53:44 GMT-0400 (Horário Padrão do Amazonas)
+[debug] [2025-10-11T15:53:44.297Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  D:\tcc\firebaseFunctions\functions
+
